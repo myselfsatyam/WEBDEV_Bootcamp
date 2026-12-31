@@ -1,5 +1,5 @@
 {
-  "name": "mycli",
+  "name": "todo",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -10,6 +10,6 @@
   "keywords": [],
   "type": "commonjs",
   "dependencies": {
-    "commander": "^15.1.0"
+    "express": "^5.3.0"
   }
 }
