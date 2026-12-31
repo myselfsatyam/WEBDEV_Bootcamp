@@ -136,11 +136,24 @@ Nested changes affect original?	Yes	     No
 //3.Deep Copy :  completely independent copy, including nested objects.
 
 const user4 = structuredClone(user1);
+//or const user4 = JSON.parse(JSON.stringify(user1));
 
 user4.address.city = "Delhi";
 
 console.log(user1.address.city); // Agra
 console.log(user4.address.city); // Delhi
+
+
+//4.Optional chaining : to avoid error when accessing nested properties of an object.
+const user5 = {
+    name: "Rahul",
+    address: {
+        city: "Agra"
+    }
+};
+
+console.log(user5.address?.city); // Agra
+console.log(user5.address?.state); // undefined, no error   
 
 
 
